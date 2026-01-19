@@ -48,3 +48,19 @@ Pagination link information is included in the response, along with the response
 * Previous
 * Last
 
+# 2 Authentication
+
+## 2.1 Token Generation
+
+It is integrated with Keycloak to establish security measures for API access. The Access Token generation API is included as part of the API Definition. The following are the specific details of the token API:
+
+EndPoint: /openid-connect/token/
+
+To generate a token, fill in the required parameters as follows:
+
+| Name     | Data Type | Description | Required |
+|----------|-----------|-------------|----------|
+| username |  String   |   'user'    |Y         |
+| password |  String   | Provide Paasword   |Y  |
+| client_secret |  String   | 'client secret'   |Y  |
+| client_id |  String   | ObjectService   |Y  |
