@@ -142,31 +142,31 @@ The following table describes the Error Response Codes:
 | 403 |  Forbidden   | The user role associated with the authenticating API key does not have permissions to perform the API request.   |
 | 404 |  Not found   | The requested resource does not exist.   |
 
-4 Objects Metadata
+# 4 Objects Metadata
 Specific meta data APIs are provided for getting more details regarding existing Object, following is a quick list of meta data APIs:
 
 | API | Description | 
 |----------|-----------|
-| Get List of Fields for GSO |  This API provides a list of fully qualified paths for all fields for a given Object      |
-| Get Schema Definition for GSO |  This API provides JSON/XML schema definition for given GSO    |
+| Get List of Fields for Objects |  This API provides a list of fully qualified paths for all fields for a given Object      |
+| Get Schema Definition for Objects|  This API provides JSON/XML schema definition for given Object|
 
-## 4.2 Get List of Fields for Object
+## 4.1 Get List of Fields for Object
 
 `/metadata/object/{object}/fields`
 
 This API provides a list of fully qualified paths for all fields for a given Object. These paths can be used for other metadata APIs or to build an EQL condition.
 
-6.2.1 Parameters
+4.1.1 Parameters
 
 | Name     | Data Type | Description | Required |
 |----------|-----------|-------------|----------|
 | schemaType |  String   |   Allowed values are: SWAGGER/JSON/XML Selected default value is SWAGGER  |Y    |
 | Object |  String   | Name of the object   |Y  |
-| includeRelationName |  boolean   | When this flag is set to true, the generated schema will include the GSO name of the relation. If set to false, the generated schema will include the relation name as displayed in GSO Designer.   |N  |
+| includeRelationName |  boolean   | When this flag is set to true, the generated schema will include the Object name of the relation. If set to false, the generated schema will include the relation name as displayed in the Application.   |N  |
 
-For Example, if you provide the following input values in Request as shown in the screenshot below.
-gso  : The API provides the schema definition for Employee GSO.
-schemaType : You can choose schema type as Swagger ,JSON or XML, in the example the selected schema is Swagger.
+For Example, if you provide the following input values in the request as shown in the screenshot below.
+Object: The API provides the schema definition for the Employee Object.
+schemaType: You can choose schema type as Swagger,JSON or XML in the example, the selected schema is Swagger.
 
 ![Screenshot_20-1-2026_12149_](https://github.com/user-attachments/assets/4c029dc8-eae1-4e06-a831-4f3015c2c738)
 
