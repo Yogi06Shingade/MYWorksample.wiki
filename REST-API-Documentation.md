@@ -116,3 +116,86 @@ For example, if you provide the above input values in a request for each API par
 `"scope": "openid"`
 `}`
 
+# 3 Response Codes and Error Handling
+REST APIs utilize standard HTTP response codes to communicate the outcome of an API request, whether it was successful or not. Each API definition includes specific HTTP response codes. Below is a comprehensive list of the HTTP response codes that REST APIs return.
+
+## 3.1 API Response Codes
+
+### 3.1.1 Success Response Codes
+The following table describes the Success Response Codes:
+
+| Status Code | Text | Description | 
+|----------|-----------|-------------|
+| 200 |  Accepted      |   The request was successful and data has been returned.    |
+| 204 |  No content    | The request was successful, and there was no data to be returned   |
+| 206 |  More data exists   | The request was successful, and there was more data for the request universe.   |
+| 304 |  No modification found   | The request was successful, and there was no data to be returned.   |
+
+### 3.1.2 Error Response Codes
+
+The following table describes the Error Response Codes:
+
+| Status Code | Text | Description | 
+|----------|-----------|-------------|
+| 400 |  Bad request      |   The request was unacceptable, often due to incorrect parameters or a missing required parameter.    |
+| 401 |  Unauthorized    | The API key and secret is not valid.   |
+| 403 |  Forbidden   | The user role associated with the authenticating API key does not have permissions to perform the API request.   |
+| 404 |  Not found   | The requested resource does not exist.   |
+
+4 Objects Metadata
+Specific meta data APIs are provided for getting more details regarding existing Object, following is a quick list of meta data APIs:
+
+| API | Description | 
+|----------|-----------|
+| Get List of Fields for GSO |  This API provides a list of fully qualified paths for all fields for a given Object      |
+| Get Schema Definition for GSO |  This API provides JSON/XML schema definition for given GSO    |
+
+## 4.2 Get List of Fields for Object
+
+`/metadata/object/{object}/fields`
+
+This API provides a list of fully qualified paths for all fields for a given Object. These paths can be used for other metadata APIs or to build an EQL condition.
+
+6.2.1 Parameters
+
+| Name     | Data Type | Description | Required |
+|----------|-----------|-------------|----------|
+| schemaType |  String   |   Allowed values are: SWAGGER/JSON/XML Selected default value is SWAGGER  |Y    |
+| Object |  String   | Name of the object   |Y  |
+| includeRelationName |  boolean   | When this flag is set to true, the generated schema will include the GSO name of the relation. If set to false, the generated schema will include the relation name as displayed in GSO Designer.   |N  |
+
+For Example, if you provide the following input values in Request as shown in the screenshot below.
+gso  : The API provides the schema definition for Employee GSO.
+schemaType : You can choose schema type as Swagger ,JSON or XML, in the example the selected schema is Swagger.
+
+![Screenshot_20-1-2026_12149_](https://github.com/user-attachments/assets/4c029dc8-eae1-4e06-a831-4f3015c2c738)
+
+The sample request response for this API is given below:
+
+**Request Sample / JavaScript/ XMLHttpRequest**
+
+`const data = null;`
+`const xhr = new XMLHttpRequest();`
+`xhr.withCredentials = true;`
+`xhr.addEventListener("readystatechange", function () {`
+`if (this.readyState === this.DONE) {`
+    `console.log(this.responseText);`
+  `}`
+`});`
+`xhr.open("GET", "https://in.com:8612/Service/metadata/Object/Employee?`
+`includeRelationName=true&schemaType=SWAGGER");`
+`xhr.setRequestHeader("Content-Type", "application/json");`
+`xhr.setRequestHeader("Authorization", "token");`
+`xhr.send(data);`
+
+**Response**
+`{`
+`"Employee": {`
+`"type": "object",`
+    `"properties": {`
+      `"EmployeeDetail": {`
+        `"type": "object",`
+        `"description": "Employee Details",`
+        `"required": [`
+          `"EMPLEmployeeName"`
+        `],`
