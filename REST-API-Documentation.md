@@ -64,3 +64,55 @@ To generate a token, fill in the required parameters as follows:
 | password |  String   | Provide Paasword   |Y  |
 | client_secret |  String   | 'client secret'   |Y  |
 | client_id |  String   | ObjectService   |Y  |
+
+For example, if you provide the above input values in a request for each API parameter, the API will provide a response as shown in the following screenshot:
+
+<img width="837" height="548" alt="RESTAPI01" src="https://github.com/user-attachments/assets/f7a12d9c-0071-42c0-a511-9b9312a75294" />
+
+**Request**
+
+`const qs = require("querystring");`
+`const http = require("https");`
+`const options = {`
+`"method": "POST",`
+`"hostname": "repo.com",`
+`"port": "9343",`
+`"path": "/auth/realms/edm/protocol/openid-connect/token/",`
+`"headers": {`
+`"Content-Type": "application/x-www-form-urlencoded",`
+`"Authorization": "token"`
+  `}`
+`};`
+`const req = http.request(options, function (res) {`
+`const chunks = [];`
+  `res.on("data", function (chunk) {`
+    `chunks.push(chunk);`
+  `});`
+  `res.on("end", function () {`
+`const body = Buffer.concat(chunks);`
+    `console.log(body.toString());`
+  `});`
+`});`
+`req.write(qs.stringify({`
+  `password: 'user1@123',`
+  `grant_type: 'password',`
+  `client_secret: '8ff02b-b7e-4e8-ab3-8e106c3c',`
+  `client_id: 'Objects',`
+  `username: 'user1'`
+`}));`
+`req.end();`
+
+**Response**
+
+`{`
+`"access_token": "generated token",`
+`"expires_in": 36000,`
+`"refresh_expires_in": 1800,`
+`"refresh_token": "refresh token",`
+`"token_type": "Bearer",`
+`"id_token": "id token",`
+`"not-before-policy": 0,`
+`"session_state": "a4cd0f-643e-418a-b5b8-ad44aff42",`
+`"scope": "openid"`
+`}`
+
