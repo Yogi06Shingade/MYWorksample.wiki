@@ -58,3 +58,25 @@ Appendix 4: ‘New User Registration’ Wireframe:
 | 8 |  Security Answer | Textbox |   Alpha Numeric  | Yes   | Min char: 2 Max char: 36 |
 | 9 |  Register | Command Button |   N/A    | N/A | On click, if all validations pass, navigate user to ‘Registration Complete’ page in the same browser, or else display inline error messages |
 | 10 |  Cancel | Command Button |   N/A    | N/A | On click, discard the data entered and navigate the user to the home page. |
+
+Appendix 6: ‘Registration Complete’ Wireframe:
+
+<img width="611" height="250" alt="image" src="https://github.com/user-attachments/assets/4de7f4a4-9418-4365-bff3-ace4368ba67d" />
+
+Appendix 7: ‘Registration Complete’ Page Data Table:
+
+| ID  | Field Name | Field Type | Content | Required Field | Notes |
+|-----|-----------|-----------|---------|----------|----------|
+| 1 |  Registration Complete | Text |   N/A    | No       | Page Title |
+| 2 |  Congratulations for completing online registration | Text |   N/A    | No   |   |
+| 3 |  Please Login to manage your account | Hyperlink |  N/A    | No    | On click, navigate the user to ‘Login’ page in the same browser window |
+
+Appendix 8: Inline Error Messages:
+
+| Failed Validation  | Error Message Displayed |
+|-----|-----------|
+| All required data is entered |  <Data Field Name> is a required data. | 
+| Email address is in a valid format |  Enter a valid email address. | 
+| Email address is unique |  Email address entered is already associated with an active account | 
+| Password entered is in a valid format |  Password must be between 8 and 16 characters | 
+| Re-entered password matches the password entered |  Re-entered password does not match the password entered | 
