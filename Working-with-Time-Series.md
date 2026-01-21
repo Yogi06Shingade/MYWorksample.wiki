@@ -1,9 +1,15 @@
-# 1 Time Series
+# 1 Time Series Module
 
 ## 1.1 What is TimeSeries
 
-A Time Series represents a business data element whose value may vary over specific periods in the past or future. The Time Series (TS) allows the system to store and retrieve the valid value of an attribute corresponding to a particular date or date range. Business data, such as Ratings, cash flow, and identifiers, change over a period whose history should be maintained as received by the vendor. This ensures that the historical data, current data, 
-and future-effective data are managed accurately, enabling time-based processing of business rules, calculations, and reporting.
+A Time Series (TS) represents a business data element whose value can change over defined periods of time in the past, present, or future. Instead of storing only the latest value, a time series structure enables the system to capture, preserve, and retrieve values as they were valid at a specific point in time or over a defined date range.
+
+The Time Series framework allows the system to maintain temporal accuracy by associating each value of a business attribute with:
+
+* A start (effective) date
+* An end (expiry) date
+
+This ensures that the system can correctly determine which value was valid on any given business date, supporting historical analysis, current operations, and future-dated changes.
 
 For example, the rating for IBM was "A+" last week and is "A++" this week; the coupon rate for a municipal bond is 5% this year and will be 7% next year. In Securities, time-series support controls the handling of incoming message data for selected tables and attributes (fields). It determines whether the message updates an existing record for an issue or creates a new record for the issue that applies to a specific time period.
 
