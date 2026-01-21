@@ -5,7 +5,7 @@
 A Time Series represents a business data element whose value may vary over specific periods in the past or future. The Time Series (TS) allows the system to store and retrieve the valid value of an attribute corresponding to a particular date or date range. Business data, such as Ratings, cash flow, and identifiers, change over a period whose history should be maintained as received by the vendor. This ensures that the historical data, current data, 
 and future-effective data are managed accurately, enabling time-based processing of business rules, calculations, and reporting.
 
-For example, the rating for IBM was "A+" last week and is "A++" this week; the coupon rate for a municipal bond is 5% this year and will be 7% next year. In GoldenSource Securities, time-series support controls the handling of incoming message data for selected tables and attributes (fields). It determines whether the message updates an existing record for an issue or creates a new record for the issue that applies to a specific time period
+For example, the rating for IBM was "A+" last week and is "A++" this week; the coupon rate for a municipal bond is 5% this year and will be 7% next year. In Securities, time-series support controls the handling of incoming message data for selected tables and attributes (fields). It determines whether the message updates an existing record for an issue or creates a new record for the issue that applies to a specific time period.
 
 ### 1.1.1 What's new?
 
