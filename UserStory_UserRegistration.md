@@ -30,8 +30,6 @@ The following user story provides a detailed description of the user registratio
 
 Appendix 1: ‘New User Registration’ Process Flow:
 
-<img width="625" height="721" alt="image" src="https://github.com/user-attachments/assets/0c923069-1aa3-4682-9e4b-167edbddf309" />
-
 <img width="625" height="721" alt="image" src="https://github.com/user-attachments/assets/d44e5f78-bd30-44ba-9509-2848f93b3b29" />
 
 Appendix 2: Display ‘Registration’ Link wireframe1:
