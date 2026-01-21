@@ -49,7 +49,7 @@ This ensures accurate management of:
 Key principle:
 * At any given time, only one valid value of an attribute can exist for a particular Time Series configuration. This guarantees data consistency and integrity in time-dependent processing.
 
-1.4 Pre-requisities
+## 1.4 Pre-requisities
 
 Ensure that the following checks are enabled:
 
