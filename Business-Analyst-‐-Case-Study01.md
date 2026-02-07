@@ -28,18 +28,23 @@ Perform the following tasks:
 
 # Analysis and Proposed Solution
 
-1.	As a business analyst, what role do you think you play here?
-Role of the Business Analyst
-As a Business Analyst in this case, my role is to act as the bridge between business needs and technical solutions. The role includes specifically:
-•	Elicit and analyze the requirements from stakeholders (SME, product owners, management, universities, clinics, and researchers).
-•	Assess current state vs. desired future state to identify gaps in functionality, usability, and integration.
-•	Clarify what features and integrations are essential and based on this, define the solution scope (for example, APIs, booking enhancements, and cost transparency).
-•	Evaluate options (internal development vs. third-party vendor) considering cost, ROI, efficiency, and delivery timelines.
-•	Coordinate communication between the PMO, IT teams, vendors, and end users to ensure alignment.
-•	Support decision-making by providing structured analysis, feasibility studies, and prioritization of requirements.
+1. As a business analyst, what role do you think you play here?
 
-2.	How would you apply the business analysis core concept model to this challenge?
-Applying the Business Analysis Core Concept Model (BACCM)
+**Role of the Business Analyst**
+
+As a Business Analyst in this case, my role is to act as the bridge between business needs and technical solutions. The role includes specifically:
+
+* Elicit and analyze the requirements from stakeholders (SME, product owners, management, universities, clinics, and researchers).
+* Assess current state vs. desired future state to identify gaps in functionality, usability, and integration.
+* Clarify what features and integrations are essential and based on this, define the solution scope (for example, APIs, booking enhancements, and cost transparency).
+* Evaluate options (internal development vs. third-party vendor) considering cost, ROI, efficiency, and delivery timelines.
+* Coordinate communication between the PMO, IT teams, vendors, and end users to ensure alignment.
+* Support decision-making by providing structured analysis, feasibility studies, and prioritization of requirements.
+
+2. How would you apply the business analysis core concept model to this challenge?
+
+**Applying the Business Analysis Core Concept Model (BACCM)**
+
 The BACCM comprises six core concepts, as described in the following table:
 
 
