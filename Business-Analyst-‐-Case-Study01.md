@@ -91,4 +91,57 @@ The BACCM comprises six core concepts, as described in the following table:
 > * Mobile-friendly access.
 > * Reporting dashboards.
 
+2. Existing Capabilities and Resources
+
+**Current Capabilities**
+
+* Rare equipment and strong university partnerships (core differentiator).
+* Existing IT infrastructure: Legacy portal and call center.
+* Internal PMO and IT staff: Experienced in managing projects, but limited in modern web/API development.
+
+**Resources to Leverage**
+
+* Domain expertise: Deep knowledge of imaging workflows and university collaboration.
+* Existing portal data: Can be migrated or integrated into new systems.
+* University IT teams:  Collaborators for integration testing.
+
+3. Considering Third-Party Vendor Engagement: Engaging a third-party vendor may involve the following benefits and risks.
+
+**Benefits**
+
+* Faster delivery using pre-built healthcare IT solutions.
+* Access to specialized expertise in APIs, healthcare compliance, and UX.
+* Reduced risk of technical debt compared to internal custom build.
+
+**Risks**
+
+* Higher upfront cost.
+* Potential need for customization to fit XYZ’s unique workflows.
+* Vendor dependency for future upgrades.
+Recommendation: Engage a vendor for core platform development while retaining internal staff for customization, integration, and ongoing support.
+
+4. Activities to Plan (Given Urgency)
+
+Phase 1: Initiation (0–2 months)
+* Stakeholder workshops to refine requirements.
+* Capability assessment of current IT systems.
+* Business case development (ROI, efficiency gains).
+* Vendor evaluation (RFP, demos, cost-benefit analysis).
+
+Phase 2: Quick Wins (2–6 months)
+* Extend booking horizon to 6 months.
+* Add cost visibility to portal.
+* Begin bulk booking functionality.
+
+Phase 3: Core Implementation (6–12 months)
+* API development/integration with university systems.
+* Portal redesign with modern UX and authentication.
+* Pilot testing with select universities.
+
+Phase 4: Full Rollout (12–18 months)
+* Mobile-friendly access.
+* Reporting dashboards.
+* Change management and training for adoption.
+
+
 
