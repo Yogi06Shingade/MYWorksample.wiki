@@ -47,4 +47,41 @@ As a Business Analyst in this case, my role is to act as the bridge between busi
 
 The BACCM comprises six core concepts, as described in the following table:
 
+| Core Concepts | Application to XYZ Imaging Labs |
+|----------|-----------|
+| Change |  Transition from outdated portal to a modern, integrated solution with APIs, better booking, and improved customer experience.   |   
+|  Need |  Customers require seamless integration with their systems, bulk booking, cost transparency, and extended scheduling. Project manager requires efficiency, ROI, and quick delivery.| 
+| Solution |  Suggested a new or upgraded platform with API capabilities, enhanced booking features, cost visibility, and user-friendly design. The system could involve third-party vendor implementation.| 
+| Stakeholder |  Internal stakeholders: PMO, Project Manager, IT staff. External Stakeholder: Universities, clinics, researchers, patients. Vendors may also be stakeholders if engaged. |
+| Value |  Improved customer satisfaction, operational efficiency, and justified ROI.| 
+| Context |  Healthcare industry with specialized equipment, academic partnerships, cost-conscious environment, and urgency for modernization.| 
+
+**Activities to Plan:**
+
+* Stakeholder workshops to refine requirements and prioritize features.
+* Capability assessment of current IT systems and staff expertise.
+* Vendor evaluation (RFP process, demos, cost-benefit analysis).
+* Business case development to justify investment and ROI.
+* Implementation roadmap balancing quick wins (e.g., extended booking window) with long-term goals (API integrations).
+* Change management plan to ensure adoption across universities and clinics.
+
+BACCM Evaluation
+1. Business Need and Solution Scope
+Business Need
+•	Enhancing the customer experience: Current portal is outdated, lacks integration, and frustrates users.
+•	Operational efficiency: Bulk booking, extended scheduling, and cost transparency are critical for universities and clinics.
+•	Competitive positioning: To remain a leader in the respective market, XYZ must match equipment excellence with service excellence.
+•	ROI justification: Investment must demonstrate measurable improvements in satisfaction, efficiency, and revenue.
+Solution Scope
+•	Core features: 
+o	API integration with university/clinic systems.
+o	Extended booking horizon (approx. 6 months).
+o	Bulk booking functionality.
+o	Cost transparency.
+o	Enhanced authentication process (single sign-on).
+•	Enhancements: 
+o	Redesigned portal with improved UX.
+o	Mobile-friendly access.
+o	Reporting dashboards.
+
 
